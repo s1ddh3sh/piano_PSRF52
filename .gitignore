@@ -1,0 +1,20 @@
+node_modules/
+dist/
+coverage/
+*.log
+.DS_Store
+
+# Tauri (Phase 5)
+src-tauri/target/
+
+# Python research
+research/.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large recordings: keep the folder, ignore audio by default.
+# Commit small test fixtures explicitly with `git add -f`.
+research/recordings/**/*.wav
+!research/recordings/.gitkeep
+*.md
